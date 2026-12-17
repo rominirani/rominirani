@@ -199,3 +199,5 @@ Every two weeks, I round up the key product releases and engineering posts from 
 ## Write for Google Cloud Medium
 
 If you are building with Google Cloud and want to share practical lessons with fellow developers, you are welcome to contribute to the [Google Cloud - Community](https://medium.com/google-cloud) publication on Medium.
+
+<!-- Last updated: December 2026 -->
