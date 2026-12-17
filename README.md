@@ -10,7 +10,6 @@ I am a Developer Advocate at Google Cloud based in Mumbai. I write hands-on tuto
 
 | Section | Count | What It Covers |
 | :--- | :-: | :--- |
-| [Book](#book-2026) | 1 | 10-chapter hands-on Python & Google AI book with runnable labs |
 | [Official Google Codelabs](#official-google-codelabs-2026) | 8 | Step-by-step labs for Google Antigravity, Gemini Decisions API, MCP Toolbox & ADK |
 | [Google Antigravity](#google-antigravity-ide-cli-skills-mcp-apps--remote-agents) | 15 | Antigravity 2.0, CLI, Skills, MCP Apps, Remote Control, Remote Agents & SDK |
 | [MCP, WebMCP & Agent Skills](#model-context-protocol-mcp-webmcp--agent-skills) | 18 | Google Cloud CLI Remote MCP, Managed MCP Servers, Google Cloud Skills & WebMCP |
@@ -19,13 +18,6 @@ I am a Developer Advocate at Google Cloud based in Mumbai. I write hands-on tuto
 | [Google Cloud Architecture, Data & Security](#google-cloud-architecture-data--security) | 6 | Governed Context Layers, Cloud Run Sandboxes, Hackathon Security, BigQuery Graph & Pub/Sub SMT |
 | [Engineering Reflections & Community](#engineering-reflections--community-curation) | 3 | Editorial notes on AI publishing, system clarity & community highlights |
 | [GCP Technology Nuggets Newsletter](#bi-weekly-newsletter-google-cloud-platform-technology-nuggets-2026) | 23 | Bi-weekly Google Cloud blog roundups (Jan - Dec 2026) on Substack, Medium & YouTube |
-
----
-
-## Book (2026)
-
-- **[From Prompt to Production with Python & Google AI](https://github.com/rominirani/from-prompt-to-production)** *(Oct - Nov 2026)*
-  A 10-chapter open-source book and runnable Python lab suite that walks step by step from your first prompt in Google AI Studio through `uv`, Pydantic, `pytest`, Google Antigravity, FastAPI, MCP, Google ADK, Cloud Run, and the Antigravity SDK.
 
 ---
 
